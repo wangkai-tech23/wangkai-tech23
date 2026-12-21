@@ -16,35 +16,47 @@ Kai Wang is a full Professor with School of Computer Science and Technology (Wei
 
 ### 2027
 
-1. **BCK-Net: Background-Consistent Koopman Dynamics for Infrared Video Small Target Detection.** *IEEE Transactions on Image Processing*, 2027. [DOI](https://doi.org/10.1109/TIP.2026.3762923)
+**BCK-Net: Background-Consistent Koopman Dynamics for Infrared Video Small Target Detection.** *<font color="DarkRed">IEEE Transactions on Image Processing<font>*, 2027. [DOI](https://doi.org/10.1109/TIP.2026.3762923)
 
-2. **Towards Data Consistency across Overlapping MEC Regions for UAV-Edge Services.** *IEEE Transactions on Mobile Computing*, 2027. [DOI](https://doi.org/10.1109/TMC.2026.3756387)
+**Towards Data Consistency across Overlapping MEC Regions for UAV-Edge Services.** *IEEE Transactions on Mobile Computing*, 2027. [DOI](https://doi.org/10.1109/TMC.2026.3756387)
 
 ### 2026
 
-3. **STATGRAPH: Effective In-Vehicle Intrusion Detection via Multi-View Statistical Graph Learning.** *IEEE Transactions on Mobile Computing*, 2026. [DOI](https://doi.org/10.1109/TMC.2025.3636517)
+**STATGRAPH: Effective In-Vehicle Intrusion Detection via Multi-View Statistical Graph Learning.** *IEEE Transactions on Mobile Computing*, 2026. [DOI](https://doi.org/10.1109/TMC.2025.3636517)
 
-4. **Hierarchical GNN Message Passing for Node-Level Anomaly Detection in Industrial Control Systems.** *IEEE Transactions on Dependable and Secure Computing*, 2026. [DOI](https://doi.org/10.1109/TDSC.2025.3623299)
+**Hierarchical GNN Message Passing for Node-Level Anomaly Detection in Industrial Control Systems.** *IEEE Transactions on Dependable and Secure Computing*, 2026. [DOI](https://doi.org/10.1109/TDSC.2025.3623299)
 
-5. **Attend to Evidence: Evidence-Anchored Spatial Attention Supervision for Multimodal RLVR.** *Findings of EMNLP*, 2026. [Paper](https://aclanthology.org/2026.findings-emnlp.204/)
+**Attend to Evidence: Evidence-Anchored Spatial Attention Supervision for Multimodal RLVR.** *Findings of EMNLP*, 2026. [Paper](https://aclanthology.org/2026.findings-emnlp.204/)
+
+**FADMFormer: Frequency-Aware and Deep-Guided Multi-Semantic Transformer for Infrared Small Target Detection.** *Infrared Physics and Technology*, 2026. [DOI](https://doi.org/10.1016/j.infrared.2026.107027)
 
 ### 2025
 
-6. **XIPHOS: Adaptive In-Vehicle Intrusion Detection via Unsupervised Graph Contrastive Learning.** *IEEE Transactions on Information Forensics and Security*, 2025. [DOI](https://doi.org/10.1109/TIFS.2025.3616624)
+**XIPHOS: Adaptive In-Vehicle Intrusion Detection via Unsupervised Graph Contrastive Learning.** *IEEE Transactions on Information Forensics and Security*, 2025. [DOI](https://doi.org/10.1109/TIFS.2025.3616624)
 
-7. **Optimizing Consistency in Distributed Data Services: The CP-Raft Protocol for High-Performance and Fault-Tolerant Replication.** *IEEE Transactions on Services Computing*, 2025. [DOI](https://doi.org/10.1109/TSC.2025.3577505)
+**Optimizing Consistency in Distributed Data Services: The CP-Raft Protocol for High-Performance and Fault-Tolerant Replication.** *IEEE Transactions on Services Computing*, 2025. [DOI](https://doi.org/10.1109/TSC.2025.3577505)
 
-8. **LiPar: A Lightweight Parallel Learning Model for Practical In-Vehicle Network Intrusion Detection.** *IEEE Transactions on Intelligent Transportation Systems*, 2025. [DOI](https://doi.org/10.1109/TITS.2025.3605465)
+**LiPar: A Lightweight Parallel Learning Model for Practical In-Vehicle Network Intrusion Detection.** *IEEE Transactions on Intelligent Transportation Systems*, 2025. [DOI](https://doi.org/10.1109/TITS.2025.3605465)
 
-9. **Anomaly Detection via Semantically Conjugate View Learning on Industrial Temporal Data.** *IEEE Internet of Things Journal*, 2025. [DOI](https://doi.org/10.1109/JIOT.2025.3527694)
+**Graph Optimization via Decoupled Edge Tuning for Efficient Industrial Anomaly Detection.** *IEEE Transactions on Network Science and Engineering*, 2025. [DOI](https://doi.org/10.1109/TNSE.2025.3567671)
+
+**Anomaly Detection via Semantically Conjugate View Learning on Industrial Temporal Data.** *IEEE Internet of Things Journal*, 2025. [DOI](https://doi.org/10.1109/JIOT.2025.3527694)
+
+**KDRSFL: A knowledge distillation resistance transfer framework for defending model inversion attacks in split federated learning.** *Future Generation Computer Systems*, 2025. [DOI](https://doi.org/10.1016/j.future.2024.107637)
+
+### 2024
+
+**Computation Cost-driven Offloading Strategy based on Reinforcement Learning for Consumer Devices.** *IEEE Transactions on Consumer Electronics*, 2024. [DOI](https://doi.org/10.1109/TCE.2024.3357459)
 
 ### 2023
 
-10. **Process-Oriented Heterogeneous Graph Learning in GNN-Based ICS Anomalous Pattern Recognition.** *Pattern Recognition*, 2023. [DOI](https://doi.org/10.1016/j.patcog.2023.109661)
+**Analysis of Recent Deep Learning-based Intrusion Detection Methods for In-Vehicle Network.** *IEEE Transactions on Intelligent Transportation Systems*, 2023. [DOI](https://doi.org/10.1109/TITS.2022.3222486)
 
-11. **GNN-based Advanced Feature Integration for ICS Anomaly Detection.** *ACM Transactions on Intelligent Systems and Technology*, 2023. [DOI](https://doi.org/10.1145/362067)
+**Process-Oriented Heterogeneous Graph Learning in GNN-Based ICS Anomalous Pattern Recognition.** *Pattern Recognition*, 2023. [DOI](https://doi.org/10.1016/j.patcog.2023.109661)
+
+**GNN-based Advanced Feature Integration for ICS Anomaly Detection.** *ACM Transactions on Intelligent Systems and Technology*, 2023. [DOI](https://doi.org/10.1145/362067)
 
 ## Contact
 
 - Email: [dr.wangkai@hit.edu.cn](mailto:dr.wangkai@hit.edu.cn)
-- Homepage: [Harbin Institute of Technology](https://homepage.hit.edu.cn/CSwangkai)
+- Homepage: [Kai Wang @ Harbin Institute of Technology](https://homepage.hit.edu.cn/CSwangkai)
