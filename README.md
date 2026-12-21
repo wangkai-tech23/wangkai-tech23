@@ -12,7 +12,7 @@ Kai Wang is a full Professor with School of Computer Science and Technology (Wei
 - AI Safety
 - Deepfake Detection
 
-## Selected Publications
+## Selected Publications (First/Corresponding Author)
 
 ### 2027
 
