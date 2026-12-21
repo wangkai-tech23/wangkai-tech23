@@ -16,27 +16,27 @@ Kai Wang is a full Professor with School of Computer Science and Technology (Wei
 
 ### 2027
 
-**BCK-Net: Background-Consistent Koopman Dynamics for Infrared Video Small Target Detection.** *IEEE Transactions on Image Processing*, 2027. [DOI](https://doi.org/10.1109/TIP.2026.3762923)
+**BCK-Net: Background-Consistent Koopman Dynamics for Infrared Video Small Target Detection.** *IEEE Transactions on Image Processing*, 2027. [DOI](https://doi.org/10.1109/TIP.2026.3762923) [Code](https://github.com/liaoxiaoxi/BCK-Net)
 
-**Towards Data Consistency across Overlapping MEC Regions for UAV-Edge Services.** *IEEE Transactions on Mobile Computing*, 2027. [DOI](https://doi.org/10.1109/TMC.2026.3756387)
+**Towards Data Consistency across Overlapping MEC Regions for UAV-Edge Services.** *IEEE Transactions on Mobile Computing*, 2027. [DOI](https://doi.org/10.1109/TMC.2026.3756387) 
 
 ### 2026
 
-**STATGRAPH: Effective In-Vehicle Intrusion Detection via Multi-View Statistical Graph Learning.** *IEEE Transactions on Mobile Computing*, 2026. [DOI](https://doi.org/10.1109/TMC.2025.3636517)
+**STATGRAPH: Effective In-Vehicle Intrusion Detection via Multi-View Statistical Graph Learning.** *IEEE Transactions on Mobile Computing*, 2026. [DOI](https://doi.org/10.1109/TMC.2025.3636517) [Code]https://github.com/wangkai-tech23/StatGraph
 
 **Hierarchical GNN Message Passing for Node-Level Anomaly Detection in Industrial Control Systems.** *IEEE Transactions on Dependable and Secure Computing*, 2026. [DOI](https://doi.org/10.1109/TDSC.2025.3623299)
 
-**Attend to Evidence: Evidence-Anchored Spatial Attention Supervision for Multimodal RLVR.** *Findings of EMNLP*, 2026. [Paper](https://aclanthology.org/2026.findings-emnlp.204/)
+**Attend to Evidence: Evidence-Anchored Spatial Attention Supervision for Multimodal RLVR.** *Findings of EMNLP*, 2026. [Paper](https://aclanthology.org/2026.findings-emnlp.204/) [Code](https://github.com/Nrich-sunny/Attend-to-Evidence/)
 
-**FADMFormer: Frequency-Aware and Deep-Guided Multi-Semantic Transformer for Infrared Small Target Detection.** *Infrared Physics and Technology*, 2026. [DOI](https://doi.org/10.1016/j.infrared.2026.107027)
+**FADMFormer: Frequency-Aware and Deep-Guided Multi-Semantic Transformer for Infrared Small Target Detection.** *Infrared Physics and Technology*, 2026. [DOI](https://doi.org/10.1016/j.infrared.2026.107027) [Code](https://github.com/wangkai-tech23/FADMFormer)
 
 ### 2025
 
-**XIPHOS: Adaptive In-Vehicle Intrusion Detection via Unsupervised Graph Contrastive Learning.** *IEEE Transactions on Information Forensics and Security*, 2025. [DOI](https://doi.org/10.1109/TIFS.2025.3616624)
+**XIPHOS: Adaptive In-Vehicle Intrusion Detection via Unsupervised Graph Contrastive Learning.** *IEEE Transactions on Information Forensics and Security*, 2025. [DOI](https://doi.org/10.1109/TIFS.2025.3616624) [Code](https://github.com/wangkai-tech23/XIPHOS)
 
-**Optimizing Consistency in Distributed Data Services: The CP-Raft Protocol for High-Performance and Fault-Tolerant Replication.** *IEEE Transactions on Services Computing*, 2025. [DOI](https://doi.org/10.1109/TSC.2025.3577505)
+**Optimizing Consistency in Distributed Data Services: The CP-Raft Protocol for High-Performance and Fault-Tolerant Replication.** *IEEE Transactions on Services Computing*, 2025. [DOI](https://doi.org/10.1109/TSC.2025.3577505) [Code](https://github.com/Magnomic/CP-Raft)
 
-**LiPar: A Lightweight Parallel Learning Model for Practical In-Vehicle Network Intrusion Detection.** *IEEE Transactions on Intelligent Transportation Systems*, 2025. [DOI](https://doi.org/10.1109/TITS.2025.3605465)
+**LiPar: A Lightweight Parallel Learning Model for Practical In-Vehicle Network Intrusion Detection.** *IEEE Transactions on Intelligent Transportation Systems*, 2025. [DOI](https://doi.org/10.1109/TITS.2025.3605465) [Code](https://github.com/wangkai-tech23/LiPar)
 
 **Graph Optimization via Decoupled Edge Tuning for Efficient Industrial Anomaly Detection.** *IEEE Transactions on Network Science and Engineering*, 2025. [DOI](https://doi.org/10.1109/TNSE.2025.3567671)
 
