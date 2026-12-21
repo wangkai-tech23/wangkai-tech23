@@ -59,4 +59,4 @@ Kai Wang is a full Professor with School of Computer Science and Technology (Wei
 ## Contact
 
 - Email: [dr.wangkai@hit.edu.cn](mailto:dr.wangkai@hit.edu.cn)
-- Homepage: [Kai Wang @ Harbin Institute of Technology](https://homepage.hit.edu.cn/CSwangkai)
+- Homepage: [Kai Wang@HIT](https://homepage.hit.edu.cn/CSwangkai)
