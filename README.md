@@ -22,7 +22,7 @@ Kai Wang is a full Professor with School of Computer Science and Technology (Wei
 
 ### 2026
 
-**STATGRAPH: Effective In-Vehicle Intrusion Detection via Multi-View Statistical Graph Learning.** *IEEE Transactions on Mobile Computing*, 2026. [DOI](https://doi.org/10.1109/TMC.2025.3636517) [Code]https://github.com/wangkai-tech23/StatGraph
+**STATGRAPH: Effective In-Vehicle Intrusion Detection via Multi-View Statistical Graph Learning.** *IEEE Transactions on Mobile Computing*, 2026. [DOI](https://doi.org/10.1109/TMC.2025.3636517) [Code](https://github.com/wangkai-tech23/StatGraph)
 
 **Hierarchical GNN Message Passing for Node-Level Anomaly Detection in Industrial Control Systems.** *IEEE Transactions on Dependable and Secure Computing*, 2026. [DOI](https://doi.org/10.1109/TDSC.2025.3623299)
 
