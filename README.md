@@ -9,8 +9,7 @@ Kai Wang is a full Professor with School of Computer Science and Technology (Wei
 
 ## Research Interests
 
-- Generative AI Safety
-- Provenance and Misuse
+- AI Safety
 - Deepfake Detection
 
 ## Selected Publications
