@@ -16,6 +16,10 @@ Kai Wang is a full Professor with School of Computer Science and Technology (Wei
 
 ### 2027
 
+*BCK-Net: Background-Consistent Koopman Dynamics for Infrared Video Small Target Detection.* **IEEE Transactions on Image Processing**, 2027. [DOI](https://doi.org/10.1109/TIP.2026.3762923)
+
+*Towards Data Consistency across Overlapping MEC Regions for UAV-Edge Services.* **IEEE Transactions on Mobile Computing**, 2027. [DOI](https://doi.org/10.1109/TMC.2026.3756387)
+
 **BCK-Net: Background-Consistent Koopman Dynamics for Infrared Video Small Target Detection.** *IEEE Transactions on Image Processing*, 2027. [DOI](https://doi.org/10.1109/TIP.2026.3762923)
 
 **Towards Data Consistency across Overlapping MEC Regions for UAV-Edge Services.** *IEEE Transactions on Mobile Computing*, 2027. [DOI](https://doi.org/10.1109/TMC.2026.3756387)
