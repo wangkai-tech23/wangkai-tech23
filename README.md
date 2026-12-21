@@ -18,7 +18,9 @@ Kai Wang is a full Professor with School of Computer Science and Technology (Wei
 
 **BCK-Net: Background-Consistent Koopman Dynamics for Infrared Video Small Target Detection.** *IEEE Transactions on Image Processing*, 2027. [DOI](https://doi.org/10.1109/TIP.2026.3762923) [Code](https://github.com/liaoxiaoxi/BCK-Net)
 
-**Towards Data Consistency across Overlapping MEC Regions for UAV-Edge Services.** *IEEE Transactions on Mobile Computing*, 2027. [DOI](https://doi.org/10.1109/TMC.2026.3756387) 
+**Towards Data Consistency across Overlapping MEC Regions for UAV-Edge Services.** *IEEE Transactions on Mobile Computing*, 2027. [DOI](https://doi.org/10.1109/TMC.2026.3756387)  
+
+**FADMFormer: Frequency-Aware and Deep-Guided Multi-Semantic Transformer for Infrared Small Target Detection.** *Infrared Physics and Technology*, 2027. [DOI](https://doi.org/10.1016/j.infrared.2026.107027) [Code](https://github.com/wangkai-tech23/FADMFormer) 
 
 ### 2026
 
@@ -27,8 +29,6 @@ Kai Wang is a full Professor with School of Computer Science and Technology (Wei
 **Hierarchical GNN Message Passing for Node-Level Anomaly Detection in Industrial Control Systems.** *IEEE Transactions on Dependable and Secure Computing*, 2026. [DOI](https://doi.org/10.1109/TDSC.2025.3623299)
 
 **Attend to Evidence: Evidence-Anchored Spatial Attention Supervision for Multimodal RLVR.** *Findings of EMNLP*, 2026. [Paper](https://aclanthology.org/2026.findings-emnlp.204/) [Code](https://github.com/Nrich-sunny/Attend-to-Evidence/)
-
-**FADMFormer: Frequency-Aware and Deep-Guided Multi-Semantic Transformer for Infrared Small Target Detection.** *Infrared Physics and Technology*, 2026. [DOI](https://doi.org/10.1016/j.infrared.2026.107027) [Code](https://github.com/wangkai-tech23/FADMFormer)
 
 ### 2025
 
